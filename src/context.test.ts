@@ -1,4 +1,4 @@
-import { expectTypeOf } from 'vitest'
+import { expectTypeOf } from 'vite-plus/test'
 import type { CloudflareAccessContext, CloudflareAccessIdentity, ExecutionContext } from './context'
 import { Context } from './context'
 import { setCookie } from './helper/cookie'
