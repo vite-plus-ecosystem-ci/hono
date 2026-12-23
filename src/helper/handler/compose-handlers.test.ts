@@ -1,4 +1,4 @@
-import { expectTypeOf } from 'vitest'
+import { expectTypeOf } from 'vite-plus/test'
 import { hc } from '../../client'
 import type { InferResponseType } from '../../client'
 import { Context } from '../../context'
