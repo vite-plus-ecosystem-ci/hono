@@ -125,11 +125,10 @@ The runtime adapters under `hono/<runtime>` are no longer bundled with `hono`. I
 | `hono/vercel`             | `@hono/vercel`             |
 
 ```ts
-// From
-import { serveStatic } from 'hono/bun'
-
 // To
 import { serveStatic } from '@hono/bun'
+// From
+import { serveStatic } from 'hono/bun'
 ```
 
 `hono/cloudflare-pages` is removed without a replacement. Cloudflare recommends Workers with static assets; use `hono` on Workers instead.
@@ -178,7 +177,6 @@ If you migrate, replace the path `deno.land/x` with JSR's.
 ```ts
 // From
 import { Hono } from 'https://deno.land/x/hono/mod.ts'
-
 // To
 import { Hono } from 'jsr:@hono/hono'
 ```
@@ -393,8 +391,8 @@ import { Hono, poweredBy } from 'https://deno.land/x/hono/mod.ts' // <--- NG
 To import middleware, use `hono/middleware.ts`:
 
 ```ts
-import { Hono } from 'https://deno.land/x/hono/mod.ts'
 import { poweredBy, basicAuth } from 'https://deno.land/x/hono/middleware.ts'
+import { Hono } from 'https://deno.land/x/hono/mod.ts'
 ```
 
 ### Cookie middleware is obsolete
